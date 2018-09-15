@@ -1,19 +1,26 @@
-##  Command name=> 
-# `                `**dir**
-##  Options=>  
-# **-g**
-# **-G**
-# **-h**
-# **-si**
-# **-H**
+###  Command name=>
+## **dir**
+### (Used to display the contents of a directory)
+
+###  Options=> 
+* ## -g
+* ## -G
+* ## -h
+* ## --si
+* ## -H
 
 ***
 
-## Description:
-###  **-g 	** _ like -l, but do not list owner _
-###  **-G **   _--no-group_
-###   	  _like -l, but do not list group_
-###  **-h **   _--human-readable_
-###   	  _with -l, print sizes in human readable format (e.g., 1K 234M 2G)_
-###  **-si **	  _likewise, but use powers of 1000 not 1024_
-### ** -H **   _--dereference-command-line   _
+### Synopsis=>
+## dir -options directory_name
+
+***
+
+### Description=>
+###  **-g** ----- _like -l(turn display into listing), but do not list owner_ 
+###  **-G** ----- _like -l(turn display into listing), but do not list group_
+###   	   
+###  **-h** ----- _to see file size in human-readable format_
+###   	   
+###  **--si** -----_likewise, but use powers of 1000 not 1024_
+### **-H** -----_dereference-command-line_
